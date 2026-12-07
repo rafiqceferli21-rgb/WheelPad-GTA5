@@ -74,8 +74,7 @@ Command-line options: `--calibrate` (calibrate again), `--buttons` (button test)
 pip install pygame vgamepad
 python g29_gta.py
 ```
-Build the exe: `pip install pyinstaller` then
-`pyinstaller --onefile --console --name WheelPad --collect-all vgamepad g29_gta.py`
+Build the exe: `pip install pyinstaller` then `pyinstaller WheelPad.spec`
 
 ## License
 MIT. Not affiliated with Rockstar Games, Take-Two or Logitech.

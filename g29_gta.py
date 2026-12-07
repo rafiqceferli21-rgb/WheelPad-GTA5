@@ -15,6 +15,10 @@ import json
 import os
 import sys
 import time
+import warnings
+
+# The slim exe leaves out pygame's image/font/sound parts, which we do not use.
+warnings.filterwarnings("ignore", message=r"import \w+:", category=RuntimeWarning)
 
 # Keep reading the wheel while the game window has focus.
 os.environ["SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS"] = "1"
