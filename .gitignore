@@ -1,0 +1,7 @@
+__pycache__/
+release/
+build/
+dist/
+*.spec
+g29_config.json
+G29_GTA_BASLAT.bat
